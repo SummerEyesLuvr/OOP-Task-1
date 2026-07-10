@@ -19,7 +19,7 @@ public class task9 {
             }
         }
         else{
-            System.out.print("Error: Invalid number");
+            System.out.print("Error: Invalid number ");
         }
     }
 }
