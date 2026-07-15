@@ -17,7 +17,7 @@ public class task6 {
             System.out.println("Error: The input values of a, b and c are not valid");
         }
         else{
-            double s = (a + b + c) / 3;
+            double s = (a + b + c) / 2;
             double area = s *(s-a)*(s-b)*(s-c);
             area = Math.sqrt(s);
 
