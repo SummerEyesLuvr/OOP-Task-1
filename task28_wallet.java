@@ -49,6 +49,12 @@ public class task28_wallet {
         System.out.println("You get a bonus of "+ amount + " on your account id:" + w.id);
         w.deposit(amount);
     }
+
+    static void swap(wallet_1 w1, wallet_1 w2){
+        wallet_1 temp = w1;
+        w1 = w2;
+        w2 = temp;
+    }
     static void main(String[] args) {
         wallet_1 w1 = new wallet_1(20000);
         wallet_1 w2 = new wallet_1();
@@ -63,5 +69,8 @@ public class task28_wallet {
         w1.printInfo();
         w2.printInfo();
         w3.printInfo();
+        swap(w1, w2);
+        w1.printInfo();
+        w2.printInfo();
     }
 }
