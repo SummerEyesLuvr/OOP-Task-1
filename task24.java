@@ -1,20 +1,4 @@
 class store{
-//    String category;
-//    double minPrice, maxPrice;
-//    String brand;
-//    boolean isBrand;
-//
-//    store(String category, double minPrice, double maxPrice, String brand){
-//        this.category = category;
-//        this.minPrice = minPrice;
-//        this.maxPrice = maxPrice;
-//        this.brand = brand;
-//        this.isBrand = true;
-//    }
-//    store(){
-//        this(null, 0, 0, null);
-//    }
-
     public static void filter(String category){
         System.out.println("Filtering products based on category: " + category);
     }
